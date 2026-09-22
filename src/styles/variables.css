@@ -1,0 +1,57 @@
+:root {
+  /* ═══ Backgrounds ═══ */
+  --color-bg-deepest:    #0D0A1A;
+  --color-bg-base:       #171426;
+  --color-bg-elevated:   #1C1732;
+
+  /* ═══ Primary ═══ */
+  --color-primary:       #5C4AAC;
+  --color-primary-deep:  #3F08B4;
+
+  /* ═══ Secondary / Accent ═══ */
+  --color-accent:        #C5A8FF;
+  --color-accent-muted:  #414596;
+
+  /* ═══ Text ═══ */
+  --color-text-primary:    #DBD4FC;
+  --color-text-secondary:  rgba(219, 212, 252, 0.70);
+  --color-text-accent:     #C5A8FF;
+
+  /* ═══ Borders ═══ */
+  --color-border-subtle:   rgba(92, 74, 172, 0.20);
+  --color-border-medium:   rgba(92, 74, 172, 0.40);
+  --color-border-input:    #414596;
+  --color-border-solid:    #5C4AAC;
+
+  /* ═══ Surfaces / Cards ═══ */
+  --color-surface:         #171426;
+  --color-surface-hover:   #1C1732;
+
+  /* ═══ Shadows ═══ */
+  --color-shadow-dark:     rgba(0, 0, 0, 0.25);
+  --color-shadow-heavy:    rgba(0, 0, 0, 0.40);
+  --color-shadow-glow:     rgba(92, 74, 172, 0.15);
+  --color-shadow-accent:   rgba(92, 74, 172, 0.25);
+
+  /* ═══ Neutrals ═══ */
+  --color-white:           #FFFFFF;
+  --color-black:           #000000;
+
+  /* ═══ Gradients ═══ */
+  --gradient-page:         linear-gradient(180deg, #0D0A1A 0%, #171426 100%);
+  --gradient-hero:         linear-gradient(180deg, #171426 0%, #1C1732 100%);
+  --gradient-heading:      linear-gradient(135deg, #C5A8FF 0%, #3F08B4 100%);
+
+  /* ═══ Purple Scale ═══ */
+  --color-purple-900:      #0D0A1A;
+  --color-purple-800:      #171426;
+  --color-purple-700:      #1C1732;
+  --color-purple-600:      #3F08B4;
+  --color-purple-500:      #5C4AAC;
+  --color-purple-400:      #414596;
+  --color-purple-200:      #C5A8FF;
+  --color-purple-100:      #DBD4FC;
+
+  /* Fonts */
+  --font-primary: 'Poppins', sans-serif;
+}

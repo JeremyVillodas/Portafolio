@@ -1,9 +1,7 @@
+import MainLayout from './layouts/MainLayout/MainLayout';
+
 function App() {
-  return (
-    <>
-      <h1>HELLO WORLD</h1>
-    </>
-  );
+  return <MainLayout></MainLayout>;
 }
 
 export default App;

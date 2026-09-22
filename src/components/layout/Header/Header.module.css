@@ -1,0 +1,90 @@
+.headerContainer{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0.2rem 1rem;
+    border: 1px solid var(--color-border-subtle);
+    border-radius: 20px;
+
+    font-family: var(--font-primary);
+
+    background-color: var(--color-bg-base);
+}
+
+.headerLogo{
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+    text-decoration: none;
+}
+
+.headerLogoIcon{
+    width: 0.5rem;
+    height: 0.5rem;
+    border-radius: 50%;
+    background: var(--color-purple-200);
+}
+
+.headerLogoText{
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: var(--color-text-primary);
+}
+
+.headerList{
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.headerItem{
+    list-style: none;
+}
+
+.headerLink{
+    padding: 0.5rem 1rem;
+    border: 1px solid var(--color-border-subtle);
+    border-radius: 999px;
+
+    font-size: 0.8rem;
+    color: var(--color-text-primary);
+    text-decoration: none;
+
+    background-color: var(--color-bg-elevated);
+
+    transition: all 0.2s ease-in-out;
+}
+
+.headerLink:hover{
+    font-weight: 600;
+    background-color: var(--color-primary);
+}
+
+.active{
+    font-weight: 600;
+    background-color: var(--color-primary);
+}
+
+.headerSocial{
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+
+    & a{
+    padding: 0.5rem;
+    border: 1px solid var(--color-border-subtle);
+    border-radius: 12px;
+
+    color: var(--color-text-primary);
+    text-decoration: none;
+
+    background-color: var(--color-bg-elevated);
+
+    transition: all 0.2s ease-in-out;
+    }
+
+    & a:hover{
+        background-color: var(--color-primary);
+    }
+}
