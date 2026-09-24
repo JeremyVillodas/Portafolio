@@ -1,0 +1,19 @@
+.footerContent{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 1rem 0;
+    border-top: 1px solid var(--color-border-medium);
+
+    color: var(--color-text-secondary);
+}
+
+.footerText{
+    font-size: 0.9rem;
+
+    & a{
+        color: var(--color-text-secondary);
+        text-decoration: none;
+    }
+}

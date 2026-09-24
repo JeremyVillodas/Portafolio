@@ -32,3 +32,7 @@
     
     src: url('../assets/fonts/Poppins/Poppins-Bold.woff2') format('woff2');
 }
+
+body{
+    font-family: var(--font-primary);
+}

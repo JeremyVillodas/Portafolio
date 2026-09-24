@@ -1,0 +1,104 @@
+.contactContent{
+    display: flex;
+    gap: 3rem;
+    align-items: center;
+
+    padding: 2.5rem;
+    border: 1px solid var(--color-border-subtle);
+    border-radius: 20px;
+
+    background: var(--gradient-hero);
+    box-shadow:
+    0 0 22px var(--color-shadow-glow),
+    0 18px 36px var(--color-shadow-heavy);
+    
+}
+.contactInfo{
+    display: flex;
+    flex: 0.5;
+    flex-direction: column
+}
+
+.contactTitle{
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--color-text-primary);
+
+    & span{
+        color: var(--color-text-accent);
+    }
+}
+
+.contactDescription{
+    margin-top: 0.5rem;
+    font-size: 1rem;
+    color: var(--color-text-secondary);
+}
+
+.contactForm{
+    display: flex;
+    flex: 0.5;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.formField{
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.formLabel{
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: var(--color-text-secondary);
+}
+
+.formInput{
+    resize: none;
+
+    padding: 0.5rem 1rem;
+    border: 1px solid var(--color-border-input);
+    border-radius: 12px;
+
+    font-size: 0.9rem;
+    color: var(--color-text-primary);
+
+    background-color: var(--color-bg-deepest);
+    outline: none;
+}
+
+.formInput:focus{
+    border: 1px solid var(--color-border-solid);
+}
+
+.formInput::placeholder{
+    font-size: 0.9rem;
+}
+
+.formButton{
+    padding: 0.9rem 1rem;
+    border: none;
+    border-radius: 12px;
+
+    font-weight: 500;
+    color: var(--color-text-primary);
+
+    background-color: var(--color-primary);
+
+    transition: all 0.2s ease-in-out;
+}
+
+.formButton:hover{
+    cursor: pointer;
+    background-color: var(--color-hover);
+}
+
+:-webkit-autofill,
+:-webkit-autofill:hover, 
+:-webkit-autofill:focus {
+    -webkit-box-shadow: 0 0 0px 1000px var(--color-bg-deepest) inset;
+    transition: background-color 5000s ease-in-out 0s;
+
+    -webkit-text-fill-color: var(--color-text-primary);
+}

@@ -8,6 +8,9 @@
   --color-primary:       #5C4AAC;
   --color-primary-deep:  #3F08B4;
 
+  /* ═══ Hover ═══ */ 
+  --color-hover:         #4c3d92;
+
   /* ═══ Secondary / Accent ═══ */
   --color-accent:        #C5A8FF;
   --color-accent-muted:  #414596;
