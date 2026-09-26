@@ -1,0 +1,14 @@
+.skills{
+    margin-top: 2rem;
+}
+.skillsTitle{
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--color-text-accent);
+}
+.skillsGrid{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 1rem;
+}

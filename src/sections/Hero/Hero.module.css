@@ -1,0 +1,140 @@
+.heroContent{
+    display: flex;
+    gap: 3rem;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 2.5rem;
+    border: 1px solid var(--color-border-subtle);
+    border-radius: 28px;
+
+    background: var(--gradient-hero);
+    box-shadow:
+    0 0 22px var(--color-shadow-glow),
+    0 18px 36px var(--color-shadow-heavy);
+}
+
+.heroInfo{
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    width: fit-content;
+}
+
+.heroGreeting{
+    width: fit-content;
+    padding: 0.5rem 1rem;
+    border: 1px solid var(--color-border-subtle);
+    border-radius: 999px;
+
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--color-text-accent);
+
+    background: var(--color-bg-elevated);
+}
+
+.heroName{
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: transparent;
+
+    background: var(--gradient-heading);
+    background-clip: text;
+}
+
+.heroProfession{
+    margin:0;
+    font-size: 1.5rem;
+    font-weight: 500;
+    color: var(--color-text-primary);
+}
+
+.heroDescription{
+    margin-top: 0.9rem;
+    font-weight: 400;
+    color: var(--color-text-secondary);
+}
+
+.heroActions{
+    display:flex;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.heroContact{
+        padding: 0.9rem 1rem;
+        border: none;
+        border-radius: 12px;
+
+        font-size: 0.9rem;
+        font-weight: 600;
+        color: var(--color-text-primary);
+        text-align: center;
+        text-decoration:none;
+
+        background-color: var(--color-primary);
+        box-shadow: 0px 8px 18px var(--color-shadow-accent);
+
+        transition: all 0.3s ease-in-out;
+}
+
+.heroContact:hover{
+    cursor: pointer;
+    background-color: var(--color-hover-primary);
+}
+
+.heroGithub{
+        display: flex;
+        gap: 0.3rem;
+
+        padding: 0.9rem 1rem;
+        border: 1px solid var(--color-border-subtle);
+        border-radius: 12px;
+
+        font-size: 0.9rem;
+        font-weight: 500;
+        color: var(--color-text-primary);
+        text-align: center;
+        text-decoration:none;
+
+        background-color: var(--color-bg-elevated);
+
+        transition: all 0.3s ease-in-out;
+}
+
+.heroGithub:hover{
+    cursor: pointer;
+    border-color: var(--color-border-medium);
+    background-color: var(--color-bg-elevated);
+    box-shadow: 0px 8px 18px var(--color-shadow-accent);
+}
+
+.heroImageContainer{
+    display: flex;
+    flex: 0.6;
+    align-items: center;
+    justify-content: center;    
+}
+
+.heroImageWrapper {
+  overflow: hidden;
+  flex-shrink: 0;
+
+  width: 240px;
+  height: 240px;
+  border: 2px solid var(--color-border-subtle);
+  border-radius: 50%;
+
+  box-shadow: 0 8px 18px var(--color-shadow-accent);
+}
+
+.heroImage {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  object-position: top;
+}

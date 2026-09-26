@@ -31,7 +31,7 @@ export default function Header() {
     <header className={Styles.header}>
       <Container>
         <div className={Styles.headerContainer}>
-          <a className={Styles.headerLogo} href="#about">
+          <a className={Styles.headerLogo} href="#hero">
             <span className={Styles.headerLogoIcon}></span>
             <span className={Styles.headerLogoText}>JV.DEV</span>
           </a>
@@ -39,9 +39,9 @@ export default function Header() {
             <ul className={Styles.headerList}>
               <li className={Styles.headerItem}>
                 <a
-                  href="#about"
+                  href="#hero"
                   className={`${Styles.headerLink} ${
-                    activeSection === 'about' ? Styles.active : ''
+                    activeSection === 'hero' ? Styles.active : ''
                   }`}
                 >
                   Sobre Mi

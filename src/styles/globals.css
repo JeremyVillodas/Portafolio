@@ -31,6 +31,13 @@
     font-style: normal;
     
     src: url('../assets/fonts/Poppins/Poppins-Bold.woff2') format('woff2');
+
+}
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
 }
 
 body{
