@@ -24,3 +24,16 @@
 .skillName{
     color: var(--color-text-primary);
 }
+.small {
+    gap: 0.3rem;
+    padding: 0.35rem 0.5rem;
+}
+
+.small .skillIcon {
+    width: 16px;
+    height: 16px;
+}
+
+.small .skillName {
+    font-size: 0.75rem;
+}

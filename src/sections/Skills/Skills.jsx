@@ -1,6 +1,6 @@
 import Container from '../../components/layout/Container/Container';
 import Styles from './Skills.module.css';
-import SkillsItem from './components/SkillItem/SkillItem';
+import SkillsItem from '../../components/ui/SkillItem/SkillItem';
 import skillsData from '../../data/SkillsData';
 import skillsCategories from '../../data/SkillsCategoriesData';
 

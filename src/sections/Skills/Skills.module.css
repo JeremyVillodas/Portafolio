@@ -1,14 +1,46 @@
 .skills{
-    margin-top: 2rem;
+    padding: 3rem 0;
+}
+
+.skillsContent{
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
 }
 .skillsTitle{
+    margin: 0;
     font-size: 0.875rem;
     font-weight: 500;
     color: var(--color-text-accent);
 }
 .skillsGrid{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 1.5rem;
+}
+
+.skillsCard{
     display: flex;
-    flex-wrap: wrap;
-    gap: 1rem;
-    margin-top: 1rem;
+    flex-direction: column;
+    align-items: center;
+
+    padding : 1.5rem;
+    border: 1px solid var(--color-border-subtle);
+    border-radius: 20px;
+
+    background: var(--gradient-hero);
+    box-shadow: 0 8px 20px var(--color-shadow-dark)
+}
+
+.skillsCardTitle {
+  margin: 0 0 1.5rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--color-text-accent);
+}
+
+.skillsList {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
 }

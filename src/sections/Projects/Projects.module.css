@@ -1,0 +1,28 @@
+.projects{
+    padding: 0 0 3rem 0;
+}
+.projectsContent{
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+.projectsHeader{
+    display: flex;
+    gap: 0.7rem;
+    align-items: center;
+
+}
+
+.projectsIcon{
+    color: var(--color-primary);
+}
+
+.projectsTitle{
+    color: var(--color-text-primary)
+}
+
+.projectsGrid{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 1.5rem;
+}
