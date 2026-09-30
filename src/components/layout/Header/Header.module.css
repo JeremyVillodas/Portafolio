@@ -2,6 +2,7 @@
     position: sticky;
     z-index: 1000;
     top: 0.8rem;
+    width: 100%;
 }
 .headerContainer{
     display: flex;
@@ -90,4 +91,47 @@
 
 .headerSocial a:hover {
     background-color: var(--color-hover-primary);
+}
+
+@media (max-width:768px){
+    
+    .headerLogo{
+        display: none;
+    }
+
+    .headerList{
+        gap: 0.5rem;
+    }
+
+    .headerLink{
+        padding: 0.4rem 0.7rem;
+        font-size: 0.7rem;
+    }
+
+    .headerSocial {
+        gap: 0.3rem;
+    }
+
+    .headerSocial a {
+        padding: 0.4rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .headerContainer {
+        padding: 0.5rem 0.7rem;
+    }
+
+    .headerList {
+        gap: 0.3rem;
+    }
+
+    .headerLink {
+        padding: 0.35rem 0.55rem;
+        font-size: 0.65rem;
+    }
+
+    .headerSocial a {
+        padding: 0.3rem;
+    }
 }
