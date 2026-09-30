@@ -1,17 +1,18 @@
+import { Route, Routes } from 'react-router';
 import MainLayout from './layouts/MainLayout/MainLayout';
-import Hero from './sections/Hero/Hero';
-import Contact from './sections/Contact/Contact';
-import Skills from './sections/Skills/Skills';
-import Projects from './sections/Projects/Projects';
-
+import Home from './pages/Home/Home';
+import SimpleLayout from './layouts/SimpleLayout/SimpleLayout';
+import ProjectDetails from './pages/ProjectDetails/ProjectDetails';
 function App() {
   return (
-    <MainLayout>
-      <Hero />
-      <Skills />
-      <Projects />
-      <Contact />
-    </MainLayout>
+    <Routes>
+      <Route element={<MainLayout />}>
+        <Route path="/" element={<Home />} />
+      </Route>
+      <Route element={<SimpleLayout />}>
+        <Route path="/projects/:id" element={<ProjectDetails />} />
+      </Route>
+    </Routes>
   );
 }
 

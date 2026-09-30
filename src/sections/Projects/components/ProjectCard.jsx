@@ -1,12 +1,13 @@
 import skillsData from '../../../data/SkillsData';
 import SkillItem from '../../../components/ui/SkillItem/SkillItem';
 import Styles from './ProjectCard.module.css';
+import { Link } from 'react-router';
 export default function ProjectCard({ project }) {
   const projectTechnologies = skillsData.filter((skill) =>
     project.technologies.includes(skill.id),
   );
   return (
-    <article className={Styles.projectCard}>
+    <Link to={`/projects/${project.id}`} className={Styles.projectCard}>
       <div className={Styles.projectImageWrapper}>
         <img
           src={project.cover}
@@ -25,6 +26,6 @@ export default function ProjectCard({ project }) {
           ))}
         </div>
       </div>
-    </article>
+    </Link>
   );
 }
