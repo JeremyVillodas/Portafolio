@@ -240,3 +240,49 @@
 
   object-fit: contain;
 }
+
+@media (max-width: 768px) {
+  .projectDetailsHeader {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+
+  .projectDetailsHeader p {
+    font-size: 0.85rem;
+  }
+
+  .projectDetailsInfo {
+    flex-direction: column;
+  }
+
+  .projectDetailsName {
+    font-size: 1.5rem;
+  }
+
+  .projectDetailsGalleryImages {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .projectDetailsOtherProjectsList {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 480px) {
+  .projectDetailsName {
+    font-size: 1.3rem;
+  }
+
+  .projectDetailsGalleryImages {
+    grid-template-columns: 1fr;
+  }
+
+  .projectDetailsBack {
+    font-size: 0.8rem;
+  }
+
+  .imageModal {
+    padding: 1rem;
+  }
+}

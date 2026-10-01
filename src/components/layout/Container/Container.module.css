@@ -2,3 +2,9 @@
   width: min(100% - 2rem, 1200px);
   margin-inline: auto;
 }
+
+@media (max-width: 480px) {
+  .container {
+    width: min(100% - 1.25rem, 1200px);
+  }
+}

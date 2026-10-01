@@ -2,6 +2,9 @@
     position: sticky;
     z-index: 1000;
     top: 0.8rem;
+
+    align-self: flex-start;
+
     width: 100%;
 }
 .headerContainer{

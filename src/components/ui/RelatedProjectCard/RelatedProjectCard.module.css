@@ -46,3 +46,15 @@
 .relatedProjectDescription{
     color: var(--color-text-accent);
 }
+
+@media (max-width: 480px) {
+  .relatedProjectCard {
+    flex-direction: column;
+  }
+
+  .realatedProjectImageWrapper,
+  .relatedProjectImage {
+    width: 100%;
+    height: 160px;
+  }
+}

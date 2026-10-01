@@ -60,3 +60,13 @@
     flex-wrap: wrap;
     gap: 0.5rem;
 }
+
+@media (max-width: 480px) {
+  .projectCard {
+    padding: 1.15rem;
+  }
+
+  .projectImageWrapper {
+    height: 170px;
+  }
+}

@@ -36,3 +36,11 @@
   bottom: -10%;
   left: 40%;
 }
+
+@media (max-width: 768px) {
+  .backgroundCircle {
+    width: 280px;
+    height: 280px;
+    filter: blur(90px);
+  }
+}

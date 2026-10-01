@@ -138,3 +138,61 @@
   object-fit: cover;
   object-position: top;
 }
+
+@media (max-width: 768px) {
+  .hero{
+    margin-top: 2rem;
+  }
+
+  .heroContent {
+    flex-direction: column;
+    gap: 1.5rem;
+    padding: 1.5rem;
+  }
+
+  .heroImageContainer {
+    display: none;
+  }
+
+  .heroInfo {
+    width: 100%;
+  }
+
+  .heroName {
+    font-size: 1.85rem;
+  }
+
+  .heroProfession {
+    font-size: 1.15rem;
+  }
+
+  .heroActions {
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 480px) {
+  .heroContent {
+    padding: 1.25rem;
+    border-radius: 20px;
+  }
+
+  .heroName {
+    font-size: 1.55rem;
+  }
+
+  .heroProfession {
+    font-size: 1rem;
+  }
+
+  .heroContact,
+  .heroGithub {
+    flex: 1;
+    justify-content: center;
+
+    min-width: 8.5rem;
+    padding: 0.75rem 0.85rem;
+
+    font-size: 0.85rem;
+  }
+}

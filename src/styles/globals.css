@@ -40,10 +40,20 @@
     padding: 0;
 }
 
+html{
+    scroll-behavior: smooth;
+}
+
 body{
     font-family: var(--font-primary);
 }
 
 section[id] {
     scroll-margin-top: 6rem;
+}
+
+@media (max-width: 768px) {
+    section[id] {
+        scroll-margin-top: 5rem;
+    }
 }

@@ -102,3 +102,32 @@
 
     -webkit-text-fill-color: var(--color-text-primary);
 }
+
+@media (max-width: 768px) {
+  .contactContent {
+    flex-direction: column;
+    gap: 1.5rem;
+    padding: 1.5rem;
+  }
+
+  .contactInfo,
+  .contactForm {
+    flex: 1;
+    width: 100%;
+  }
+
+  .contactTitle {
+    font-size: 1.65rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .contactContent {
+    padding: 1.25rem;
+    border-radius: 20px;
+  }
+
+  .contactTitle {
+    font-size: 1.4rem;
+  }
+}
