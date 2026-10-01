@@ -3,8 +3,6 @@ import Styles from './Header.module.css';
 import Container from '../Container/Container';
 import { useEffect, useState } from 'react';
 
-const NAV_SECTION_IDS = ['hero', 'projects', 'contact'];
-
 export default function Header() {
   const [activeSection, setActiveSection] = useState('hero');
 
