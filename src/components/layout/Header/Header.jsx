@@ -9,52 +9,33 @@ export default function Header() {
   const [activeSection, setActiveSection] = useState('hero');
 
   useEffect(() => {
-    const ratios = new Map();
+    const sections = document.querySelectorAll('section[id]');
 
     const observer = new IntersectionObserver(
       (entries) => {
-        entries.forEach((entry) => {
-          ratios.set(entry.target.id, entry.intersectionRatio);
-        });
+        const visibleSection = entries.find((entry) => entry.isIntersecting);
 
-        let bestId = NAV_SECTION_IDS[0];
-        let bestRatio = 0;
-
-        for (const id of NAV_SECTION_IDS) {
-          const ratio = ratios.get(id) ?? 0;
-          if (ratio > bestRatio) {
-            bestRatio = ratio;
-            bestId = id;
-          }
-        }
-
-        if (bestRatio > 0) {
-          setActiveSection(bestId);
+        if (visibleSection) {
+          setActiveSection(visibleSection.target.id);
         }
       },
       {
-        rootMargin: '-20% 0px -45% 0px',
-        threshold: [
-          0, 0.05, 0.1, 0.15, 0.2, 0.25, 0.3, 0.35, 0.4, 0.45, 0.5, 0.55, 0.6,
-          0.65, 0.7, 0.75, 0.8, 0.85, 0.9, 0.95, 1,
-        ],
+        threshold: 0.5,
       },
     );
 
-    NAV_SECTION_IDS.forEach((id) => {
-      const section = document.getElementById(id);
-      if (section) {
-        observer.observe(section);
-      }
-    });
+    sections.forEach((section) => observer.observe(section));
 
     return () => observer.disconnect();
   }, []);
 
   const scrollToSection = (event, sectionId) => {
     event.preventDefault();
-    const section = document.getElementById(sectionId);
-    section?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+
+    document.getElementById(sectionId)?.scrollIntoView({
+      behavior: 'smooth',
+      block: 'start',
+    });
   };
   return (
     <header className={Styles.header}>
