@@ -46,7 +46,7 @@ export default function ProjectDetails() {
             <div className={Styles.projectDetailsDescription}>
               <h3 className={Styles.projectDetailsName}>{project.name}</h3>
               <p className={Styles.projectDetailsDescriptionText}>
-                {project.description}
+                {project.descriptionComplete}
               </p>
             </div>
             <div className={Styles.projectDetailsTechnologies}>
@@ -69,18 +69,30 @@ export default function ProjectDetails() {
                 </div>
               </div>
               <div className={Styles.projectDetailsLinks}>
-                <a
-                  href={project.demo}
-                  className={Styles.projectDetailsLinkDemo}
-                >
-                  Ver Demo en Vivo
-                </a>
-                <a
-                  href={project.github}
-                  className={Styles.projectDetailsLinkGithub}
-                >
-                  Ver Codigo Fuente
-                </a>
+                {project.demo !== '' && (
+                  <a
+                    href={project.demo}
+                    className={Styles.projectDetailsLinkUrl}
+                  >
+                    Ver Demo en Vivo
+                  </a>
+                )}
+                {project.site !== '' && (
+                  <a
+                    href={project.site}
+                    className={Styles.projectDetailsLinkUrl}
+                  >
+                    Visitar Sitio Web
+                  </a>
+                )}
+                {project.github !== '' && (
+                  <a
+                    href={project.github}
+                    className={Styles.projectDetailsLinkGithub}
+                  >
+                    Ver Codigo Fuente
+                  </a>
+                )}
               </div>
             </div>
           </div>

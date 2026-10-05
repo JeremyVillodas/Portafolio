@@ -61,6 +61,12 @@ const skillsData = [
     icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/reactrouter/reactrouter-original.svg',
     category: 'frontend',
   },
+  {
+    id: 'laravel',
+    name: 'Laravel',
+    icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg',
+    category: 'backend',
+  },
 ];
 
 export default skillsData;

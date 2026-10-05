@@ -37,3 +37,31 @@
 .small .skillName {
     font-size: 0.75rem;
 }
+
+@media (max-width: 480px) {
+
+    .skillItem{
+        padding: 0.4rem 0.8rem;
+    }
+    .skillIcon{
+        width: 1.2rem;
+        height: 1.2rem;
+    }
+    .skillName{
+        font-size: 0.8rem;
+    }
+
+    .small {
+        gap: 0.2rem;
+        padding: 0.3rem 0.5rem;
+    }
+    
+    .small .skillIcon {
+        width: 12px;
+        height: 12px;
+    }
+    
+    .small .skillName {
+        font-size: 0.7rem;
+    }
+}

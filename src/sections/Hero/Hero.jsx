@@ -1,6 +1,7 @@
 import { GithubLogoIcon } from '@phosphor-icons/react';
 import Container from '../../components/layout/Container/Container';
 import Styles from './Hero.module.css';
+import imgHero from '../../assets/images/hero/image1.webp';
 export default function Hero() {
   return (
     <section id="hero" className={Styles.hero}>
@@ -22,7 +23,7 @@ export default function Hero() {
 
               <a
                 className={Styles.heroGithub}
-                href="https://github.com/jeremyvillodas"
+                href="https://github.com/JeremyVillodas"
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -35,7 +36,7 @@ export default function Hero() {
             <div className={Styles.heroImageWrapper}>
               <img
                 className={Styles.heroImage}
-                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvWpZOQKI40h0xtGEJRDbN_kFzz4dXj5L6Pp31irniQA&s=10"
+                src={imgHero}
                 alt="Jeremy Villodas"
               />
             </div>

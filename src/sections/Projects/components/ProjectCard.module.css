@@ -66,6 +66,9 @@
     padding: 1.15rem;
   }
 
+  .projectDescription{
+    font-size: 0.9rem;
+  }
   .projectImageWrapper {
     height: 170px;
   }

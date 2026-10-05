@@ -1,3 +1,6 @@
+.contact{
+    padding: 0 0 3rem 0;
+}
 .contactContent{
     display: flex;
     gap: 3rem;
@@ -110,6 +113,9 @@
     padding: 1.5rem;
   }
 
+  .contactDescription{
+    font-size: 0.9rem;
+  }
   .contactInfo,
   .contactForm {
     flex: 1;

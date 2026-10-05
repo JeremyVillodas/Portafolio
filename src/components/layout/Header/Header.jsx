@@ -4,25 +4,48 @@ import Container from '../Container/Container';
 import { useEffect, useState } from 'react';
 
 export default function Header() {
+  const NAV_SECTION_IDS = ['hero', 'projects', 'contact'];
   const [activeSection, setActiveSection] = useState('hero');
 
   useEffect(() => {
-    const sections = document.querySelectorAll('section[id]');
+    const ratios = new Map();
 
     const observer = new IntersectionObserver(
       (entries) => {
-        const visibleSection = entries.find((entry) => entry.isIntersecting);
+        entries.forEach((entry) => {
+          ratios.set(entry.target.id, entry.intersectionRatio);
+        });
 
-        if (visibleSection) {
-          setActiveSection(visibleSection.target.id);
+        let bestId = NAV_SECTION_IDS[0];
+        let bestRatio = 0;
+
+        for (const id of NAV_SECTION_IDS) {
+          const ratio = ratios.get(id) ?? 0;
+          if (ratio > bestRatio) {
+            bestRatio = ratio;
+            bestId = id;
+          }
+        }
+
+        if (bestRatio > 0) {
+          setActiveSection(bestId);
         }
       },
       {
-        threshold: 0.5,
+        rootMargin: '-20% 0px -45% 0px',
+        threshold: [
+          0, 0.05, 0.1, 0.15, 0.2, 0.25, 0.3, 0.35, 0.4, 0.45, 0.5, 0.55, 0.6,
+          0.65, 0.7, 0.75, 0.8, 0.85, 0.9, 0.95, 1,
+        ],
       },
     );
 
-    sections.forEach((section) => observer.observe(section));
+    NAV_SECTION_IDS.forEach((id) => {
+      const section = document.getElementById(id);
+      if (section) {
+        observer.observe(section);
+      }
+    });
 
     return () => observer.disconnect();
   }, []);
@@ -85,10 +108,10 @@ export default function Header() {
             </ul>
           </nav>
           <div className={Styles.headerSocial}>
-            <a href="https://github.com/JV-DEV" aria-label="Github">
+            <a href="https://github.com/JeremyVillodas" aria-label="Github">
               <GithubLogoIcon />
             </a>
-            <a href="mailto:jv.dev@pm.me" aria-label="Email">
+            <a href="mailto:luisvillodas19@gmail.com" aria-label="Email">
               <EnvelopeIcon />
             </a>
           </div>

@@ -1,7 +1,30 @@
 import Container from '../../components/layout/Container/Container';
 import Styles from './Contact.module.css';
+import emailjs from '@emailjs/browser';
+import { useState } from 'react';
 
 export default function Contact() {
+  const [isSending, setIsSending] = useState(false);
+
+  const handleSubmit = async (e) => {
+    e.preventDefault();
+
+    const form = e.currentTarget;
+    setIsSending(true);
+
+    try {
+      await emailjs.sendForm('service_z4hkqdi', 'template_ajnuy8b', form, {
+        publicKey: 'YUOeauC1FNRHww6OK',
+      });
+      form.reset();
+      alert('Mensaje enviado correctamente. ¡Gracias por contactarme!');
+    } catch (error) {
+      alert('Error al enviar el mensaje. Por favor, inténtalo de nuevo.');
+    } finally {
+      setIsSending(false);
+    }
+  };
+
   return (
     <section id="contact" className={Styles.contact}>
       <Container>
@@ -16,7 +39,7 @@ export default function Contact() {
               próximo paso para tu negocio.
             </p>
           </div>
-          <form action="" className={Styles.contactForm}>
+          <form className={Styles.contactForm} onSubmit={handleSubmit}>
             <div className={Styles.formField}>
               <label className={Styles.formLabel} htmlFor="email">
                 Correo Electronico
@@ -57,8 +80,12 @@ export default function Contact() {
                 placeholder="Describe el alcance, el público objetivo y los objetivos principales del proyecto"
               />
             </div>
-            <button type="submit" className={Styles.formButton}>
-              Enviar Mensaje
+            <button
+              type="submit"
+              className={Styles.formButton}
+              disabled={isSending}
+            >
+              {isSending ? 'Enviando...' : 'Enviar Mensaje'}
             </button>
           </form>
         </div>
