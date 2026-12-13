@@ -9,25 +9,25 @@ import imagen4_choquehuanca from '../assets/images/projects/CHOQUEHUANCA/imagen4
 import imagen5_choquehuanca from '../assets/images/projects/CHOQUEHUANCA/imagen5.webp';
 
 const ProjectsData = [
-  {
-    id: 'grupoipeys',
-    name: 'IPEYS',
-    description:
-      'Directorio comercial que facilita la búsqueda de empresas,profesionales y servicios mediante categorías,perfiles detallados y herramientas de búsqueda.',
-    cover: coverIPEYS,
-    github: '',
-    demo: '',
-    site: 'https://grupoipeys.com/',
-    technologies: ['react', 'laravel', 'javascript', 'biome', 'reactrouter'],
-    role: 'Desarrollador FullStack',
-    gallery: [
-      { image: coverIPEYS, title: 'IPEYS' },
-      { image: imagen1_IPEYS, title: 'IPEYS' },
-      { image: imagen2_IPEYS, title: 'IPEYS' },
-    ],
-    descriptionComplete:
-      'IPEYS es un directorio comercial diseñado para facilitar la búsqueda de empresas,profesionales y servicios de diferentes sectores. La plataforma organiza la información mediante categorías como Tecnología,Diseño y Medios,Gastronomía y Alimentos,permitiendo a los usuarios explorar distintas opciones y consultar información detallada de cada perfil. \n\nParticipé en el desarrollo de la interfaz y funcionalidades del sistema utilizando React y Vite,integrando el frontend con una API desarrollada en Laravel. Implementé la navegación entre categorías y perfiles,búsqueda y paginación,consulta de información mediante Axios y visualización de documentos PDF asociados a los perfiles.',
-  },
+  // {
+  //   id: 'grupoipeys',
+  //   name: 'IPEYS',
+  //   description:
+  //     'Directorio comercial que facilita la búsqueda de empresas,profesionales y servicios mediante categorías,perfiles detallados y herramientas de búsqueda.',
+  //   cover: coverIPEYS,
+  //   github: '',
+  //   demo: '',
+  //   site: 'https://grupoipeys.com/',
+  //   technologies: ['react', 'laravel', 'javascript', 'biome', 'reactrouter'],
+  //   role: 'Desarrollador FullStack',
+  //   gallery: [
+  //     { image: coverIPEYS, title: 'IPEYS' },
+  //     { image: imagen1_IPEYS, title: 'IPEYS' },
+  //     { image: imagen2_IPEYS, title: 'IPEYS' },
+  //   ],
+  //   descriptionComplete:
+  //     'IPEYS es un directorio comercial diseñado para facilitar la búsqueda de empresas,profesionales y servicios de diferentes sectores. La plataforma organiza la información mediante categorías como Tecnología,Diseño y Medios,Gastronomía y Alimentos,permitiendo a los usuarios explorar distintas opciones y consultar información detallada de cada perfil. \n\nParticipé en el desarrollo de la interfaz y funcionalidades del sistema utilizando React y Vite,integrando el frontend con una API desarrollada en Laravel. Implementé la navegación entre categorías y perfiles,búsqueda y paginación,consulta de información mediante Axios y visualización de documentos PDF asociados a los perfiles.',
+  // },
   {
     id: 'lavanderiachoquehuanca',
     name: 'Lavandería Choquehuanca',
